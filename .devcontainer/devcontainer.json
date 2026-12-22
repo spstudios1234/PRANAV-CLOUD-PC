@@ -1,0 +1,16 @@
+{
+  "name": "Pranav Linux Desktop",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "forwardPorts": [
+    6080
+  ],
+  "portsAttributes": {
+    "6080": {
+      "label": "Linux Desktop (noVNC)",
+      "visibility": "private",
+      "protocol": "http"
+    }
+  },
+  "postCreateCommand": "sudo apt-get update && sudo DEBIAN_FRONTEND=noninteractive apt-get install -y xfce4 xfce4-terminal dbus-x11 x11vnc xvfb novnc websockify",
+  "postStartCommand": "bash .devcontainer/start-desktop.sh"
+}
