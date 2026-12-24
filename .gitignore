@@ -1,0 +1,12 @@
+# Local environment secrets
+.env
+.env.*
+!.env.example
+
+# Supabase local state
+supabase/.temp/
+supabase/.branches/
+
+# Node dependencies and logs
+node_modules/
+npm-debug.log*
